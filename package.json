@@ -1,0 +1,9 @@
+{
+  "name": "nia-ussd",
+  "version": "1.0.0",
+  "description": "Open-source USSD backbone for climate-resilient health access (bilingual EN/SW), from the M-Kliniki Nia platform",
+  "main": "nia_ussd.js",
+  "scripts": { "test": "node test/smoke.js" },
+  "license": "MIT",
+  "author": "Urban Tech for Hope Ltd"
+}
